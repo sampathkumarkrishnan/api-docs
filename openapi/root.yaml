@@ -1,0 +1,8 @@
+openapi: 3.0.4
+info:
+  title: Combined API
+  description: An ASP.NET Core Web API for managing users and subscriptions
+  contact:
+    name: Support
+    email: support@example.com
+  version: v1
